@@ -1,2 +1,4 @@
 Hello world, it's me, Colton. I am learning to code and honestly have
 no idea what I am doing right now. But I am slowly getting it!
+Hello world, it's me again. I am going to try to stage this txt file and push it to my github repository on my own this 
+time and see if I can do it myself
